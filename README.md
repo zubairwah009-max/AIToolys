@@ -19,6 +19,6 @@ A responsive luxury automotive showroom built with React, Vite, Framer Motion, G
 Create a production build with `npm run build`.
 
 ## Before going live
-Replace the sample concierge email and phone number in `src/App.jsx` with real business contact details. The contact form opens the visitor's configured email application; it does not store submissions on a server. Vehicle prices and specifications are illustrative display data and should be verified before commercial use.
+Replace the sample concierge email and phone number in `src/App.jsx` with real business contact details. The contact form opens WhatsApp with the enquiry prefilled; the visitor chooses a recipient and sends it. No submissions are stored on a server. Vehicle prices and specifications are illustrative display data and should be verified before commercial use.
 
 Deploy the Vite `dist` folder to GitHub Pages, Netlify or Vercel.
